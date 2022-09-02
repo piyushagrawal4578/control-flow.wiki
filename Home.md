@@ -7,6 +7,10 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
 
 `break;`
 
+![Untitled Diagram-Page-2 drawio (7)](https://user-images.githubusercontent.com/110447788/188217463-43cce549-5553-4479-a9bc-80cf1dc923a1.png)
+
+
+
 **lab link**
 
 **lab output link**
@@ -22,6 +26,9 @@ Using continue, we can skip the current iteration of a loop and jumps to the nex
 **Syntax**:
 
 `continue;`
+
+![Untitled Diagram drawio (21)](https://user-images.githubusercontent.com/110447788/188217507-6a489d74-1924-441d-b2b3-e4aa5c9c1de1.png)
+
 
 
 **lab link**
