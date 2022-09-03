@@ -49,7 +49,7 @@ The case statement allows us to execute the code for the particular case express
         conditon_N: Statements;
         endcase
 
-**lab lik**
+**lab link**
 
 **lab output link**
 
@@ -64,8 +64,31 @@ There are three updates for the case statement in the system Verilog and these a
 In unique case, if all the case condition is false, it will display a warning (no match is found for the case statement ) with no error.  
 If all the conditions are true or more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.
 
+**Syntax :**
+
+      unique case(condition)
+      condition_1: Statements ;
+      condition_2: Statements ;
+      ............
+      conditon_N: Statements;
+      endcase
+
 **lab link**
 
 **lab output link**
 
-## 2. unique
+## 2. unique0 case
+
+In unique0 case, if all the case condition is false, it will not display a warning with no error .   
+If all the conditions are true or more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.
+
+**Syntax :**
+
+       unique0 case(condition)
+       condition_1: Statements ;
+       condition_2: Statements ;
+       ...........
+       conditon_N: Statements;
+      endcase
+
+
