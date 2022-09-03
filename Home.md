@@ -34,3 +34,38 @@ Using continue, we can skip the current iteration of a loop and jumps to the nex
 **lab link**
 
 **lab output link**
+
+# case 
+
+The case statement allows us to execute the code for the particular case expression. This will give the proper structure for a long code and decrease the complexity of the code also.   
+ Case statement evaluates a given expression and based on the evaluated value(matching a certain condition), it executes the statements associated with it. Basically, it is used to perform different actions based on different conditions.
+
+**Syntax:**
+
+        case(condition)
+        condition_1: Statements ;
+        condition_2: Statements ;
+        ...........
+        conditon_N: Statements;
+        endcase
+
+**lab lik**
+
+**lab output link**
+
+There are three updates for the case statement in the system Verilog and these are -
+
+1. unique case  
+2. unique0 case  
+3. priority case  
+
+## 1. unique case
+
+In unique case, if all the case condition is false, it will display a warning (no match is found for the case statement ) with no error.  
+If all the conditions are true or more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.
+
+**lab link**
+
+**lab output link**
+
+## 2. unique
