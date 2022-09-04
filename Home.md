@@ -7,7 +7,7 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
 
 `break;`
 
-![Untitled Diagram-Page-2 drawio (7)](https://user-images.githubusercontent.com/110447788/188217463-43cce549-5553-4479-a9bc-80cf1dc923a1.png)
+![Untitled Diagram-Page-3 drawio (1)](https://user-images.githubusercontent.com/110447788/188300378-7daf30b0-062b-47c6-b265-bacb850aa0ed.png)
 
 
 
@@ -27,7 +27,8 @@ Using continue, we can skip the current iteration of a loop and jumps to the nex
 
 `continue;`
 
-![Untitled Diagram drawio (21)](https://user-images.githubusercontent.com/110447788/188217507-6a489d74-1924-441d-b2b3-e4aa5c9c1de1.png)
+![Untitled Diagram-Page-4 drawio (3)](https://user-images.githubusercontent.com/110447788/188300409-2097d70f-2fc7-4105-9a32-d4fc9c24c9af.png)
+
 
 
 
@@ -48,6 +49,9 @@ The case statement allows us to execute the code for the particular case express
         ...........
         conditon_N: Statements;
         endcase
+
+![Untitled Diagram-Page-5 drawio (1)](https://user-images.githubusercontent.com/110447788/188300504-805f8740-4cf9-41c7-be1a-6c50a2986b45.png)
+
 
 **lab link**
 
@@ -73,6 +77,9 @@ If all the conditions are true or more than one condition is true, it will read 
       conditon_N: Statements;
       endcase
 
+![Untitled Diagram-Page-6 drawio (3)](https://user-images.githubusercontent.com/110447788/188300519-a4af7834-91ea-44c9-9f11-c61f7497efbb.png)
+
+
 **lab link**
 
 **lab output link**
@@ -91,6 +98,12 @@ If all the conditions are true or more than one condition is true, it will read 
        conditon_N: Statements;
       endcase
 
+![Untitled Diagram-Page-8 drawio (3)](https://user-images.githubusercontent.com/110447788/188300546-eb50b6e6-a5b8-44a4-94fe-e73f828b8e9a.png)
+
+
+**lab link**
+
+**lab output link**
 
 ## 3. priority case  
 
@@ -105,4 +118,10 @@ In this type of case statement, if more than one case condition is true, it will
              conditon_N: Statements;
              endcase
 
-            
+![Untitled Diagram-Page-9 drawio (4)](https://user-images.githubusercontent.com/110447788/188300570-d5fc26b9-0fac-4499-9cbf-8785c03171f2.png)
+
+
+
+**lab link**
+
+**lab output link**           
