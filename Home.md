@@ -28,7 +28,7 @@ In the above example, break statement is used inside the loop which terminates t
 
 ![Untitled Diagram-Page-3 drawio (1)](https://user-images.githubusercontent.com/110447788/188300378-7daf30b0-062b-47c6-b265-bacb850aa0ed.png)
 
-In the above output, break statement is used inside the loop. The output shows the value for index 1 & 2, after this break statement is encountered and display "Calling break"
+In the above output, break statement is used inside the loop. The output shows the value for index 0 & 1, after this break statement is encountered and display "Calling break"
 
 
 
@@ -69,7 +69,7 @@ In the above example, **continue** statement is used inside the loop that skips 
 
 ![Untitled Diagram-Page-4 drawio (3)](https://user-images.githubusercontent.com/110447788/188300409-2097d70f-2fc7-4105-9a32-d4fc9c24c9af.png)
 
-
+In the above output, continue statement is used inside the loop. The output shows the value for iteration 0 & 1 and for iteration 2  continue statement is encountered and displays "Calling continue" and after this jumps to next iteration immediately and prints value for iteration 3 & 4
 
 
 **lab link**
@@ -100,10 +100,14 @@ The case statement allows us to execute the code for the particular case express
             default : $display("Value of x is not find");
             endcase
 
+In the above example,  here expression= "x" should match with one of the case items. In this '01' value is given to the x so the case item '01' is match with the expression = 'x'. This will print the value of x = 1
+
+
 **Flowchart:**
 
 ![Untitled Diagram-Page-5 drawio (1)](https://user-images.githubusercontent.com/110447788/188300504-805f8740-4cf9-41c7-be1a-6c50a2986b45.png)
 
+In the above output, case statement will execute for all conditions and true for one of them condition. This will print the Value of x = 1 in output
 
 **lab link**
 
@@ -137,10 +141,13 @@ If all the conditions are true or more than one condition is true, it will read 
            10 : $display(" Value of x is = %0b", x);
            11 : $display(" Value of x is = %0b", x);
            endcase
+In the above example , the unique case statement is used. Here all the condition are false, this will print the output with a warning and no error.
 
 **Flowchart:**
 
 ![Untitled Diagram-Page-6 drawio (3)](https://user-images.githubusercontent.com/110447788/188300519-a4af7834-91ea-44c9-9f11-c61f7497efbb.png)
+
+In the above output, all the condition is false so unique case gives a warning with no error.
 
 
 **lab link**
@@ -161,7 +168,6 @@ If all the conditions are true or more than one condition is true, it will read 
        conditon_N: Statements;
       endcase
 
-![Untitled Diagram-Page-8 drawio (3)](https://user-images.githubusercontent.com/110447788/188300546-eb50b6e6-a5b8-44a4-94fe-e73f828b8e9a.png)
 
 ### Example:      
             x = 2'b01;
@@ -173,7 +179,14 @@ If all the conditions are true or more than one condition is true, it will read 
             01 : $display(" Value of x is = %0b", x);
             endcase
 
+In the above example , unique0 case is used. In this two condition is true and unique0 will read the firs right or matched condition and prints the output Value of x = "1" with the warning.
+
 **Flowchart:**
+
+![Untitled Diagram-Page-8 drawio (3)](https://user-images.githubusercontent.com/110447788/188300546-eb50b6e6-a5b8-44a4-94fe-e73f828b8e9a.png)
+
+In the above output, two condition is true at a time this will make case statement is not unique , uniquq0 will read the first right matched condition and display the  Value of x is 1 with the warning 
+
 
 **lab link**
 
@@ -200,12 +213,14 @@ In this type of case statement, if more than one case condition is true, it will
             7 : $display ("Found to be 7");
             endcase
 
+In the above example, priority case is used. In this two condition is right or matched condition so priority case will read the first right condition and executed is and display the output with no warning and no error.
+
 **Flowchart:**
 
 
 ![Untitled Diagram-Page-9 drawio (4)](https://user-images.githubusercontent.com/110447788/188300570-d5fc26b9-0fac-4499-9cbf-8785c03171f2.png)
 
-
+In the above output, more than one condition is true. priority case checks the first right matched condition, executes it and display the output without warning and error.
 
 **lab link**
 
