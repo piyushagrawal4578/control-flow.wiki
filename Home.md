@@ -15,8 +15,7 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
             end
 
 
-
-
+**Flowchart:**
 
 ![Untitled Diagram-Page-1 drawio (5)](https://user-images.githubusercontent.com/110447788/188305065-221831fc-8e53-48dd-b9de-da445a1a4861.png)
 
@@ -57,7 +56,7 @@ Using continue, we can skip the current iteration of a loop and jumps to the nex
 
 
 
-
+**Flowchart:**
 
 ![Untitled Diagram-Page-1 drawio (6)](https://user-images.githubusercontent.com/110447788/188305077-aca9f33b-5b5c-4c4c-a674-a262c6c6cf7c.png)
 
@@ -96,7 +95,7 @@ The case statement allows us to execute the code for the particular case express
             default : $display("Value of x is not find");
             endcase
 
-
+**Flowchart:**
 
 ![Untitled Diagram-Page-5 drawio (1)](https://user-images.githubusercontent.com/110447788/188300504-805f8740-4cf9-41c7-be1a-6c50a2986b45.png)
 
@@ -134,6 +133,7 @@ If all the conditions are true or more than one condition is true, it will read 
            11 : $display(" Value of x is = %0b", x);
            endcase
 
+**Flowchart:**
 
 ![Untitled Diagram-Page-6 drawio (3)](https://user-images.githubusercontent.com/110447788/188300519-a4af7834-91ea-44c9-9f11-c61f7497efbb.png)
 
@@ -168,6 +168,7 @@ If all the conditions are true or more than one condition is true, it will read 
             01 : $display(" Value of x is = %0b", x);
             endcase
 
+**Flowchart:**
 
 **lab link**
 
@@ -194,7 +195,7 @@ In this type of case statement, if more than one case condition is true, it will
             7 : $display ("Found to be 7");
             endcase
 
-
+**Flowchart:**
 
 
 ![Untitled Diagram-Page-9 drawio (4)](https://user-images.githubusercontent.com/110447788/188300570-d5fc26b9-0fac-4499-9cbf-8785c03171f2.png)
