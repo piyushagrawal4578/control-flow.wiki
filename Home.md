@@ -14,6 +14,9 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
             break;
             end
 
+In the above example, break statement is used inside the loop which terminates the loop when condition is true. In this break is used at index 2 so that the loops stops at index 2 and comes out of the loop.
+
+
 
 **Flowchart:**
 
@@ -24,6 +27,8 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
 
 
 ![Untitled Diagram-Page-3 drawio (1)](https://user-images.githubusercontent.com/110447788/188300378-7daf30b0-062b-47c6-b265-bacb850aa0ed.png)
+
+In the above output, break statement is used inside the loop. The output shows the value for index 1 & 2, after this break statement is encountered and display "Calling break"
 
 
 
@@ -51,7 +56,7 @@ Using continue, we can skip the current iteration of a loop and jumps to the nex
             continue;
             end
 
-             
+In the above example, **continue** statement is used inside the loop that skips the current iteration of a loop. In the following loop **continue** is used at index 2 so that the loop skips the particular iteration at index 2 and goes for next iteration .    
 
 
 
