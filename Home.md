@@ -105,6 +105,9 @@ In the above example,  here expression= "x" should match with one of the case it
 
 **Flowchart:**
 
+![Untitled Diagram drawio (22)](https://user-images.githubusercontent.com/110447788/188325940-104e1f2f-591c-4b07-b52f-aebc9d0e3d5e.png)
+
+
 ![Untitled Diagram-Page-5 drawio (1)](https://user-images.githubusercontent.com/110447788/188300504-805f8740-4cf9-41c7-be1a-6c50a2986b45.png)
 
 In the above output, case statement will execute for all conditions and true for one of them condition. This will print the Value of x = 1 in output
