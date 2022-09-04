@@ -97,6 +97,7 @@ If all the conditions are true or more than one condition is true, it will read 
 In this type of case statement, if more than one case condition is true, it will display the output without giving any error with no warning.
 
 **Syntax :**  
+
              unique0 case(condition)
              condition_1: Statements ;
              condition_2: Statements ;
