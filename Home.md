@@ -1,5 +1,5 @@
 # break
-A break statement is used to terminate  the loop immediately .When a break statement is encountered inside a loop , the loop iteration stops there. Generally, we use break after giving the condition in code using the if statement.
+A break statement is used to terminate the loop immediately. When a break statement is encountered inside a loop, the loop iteration stops there. Generally, we use break after giving the condition in code using the if statement.
 
 We can use break statements in any loop(for, foreach, forever, do-while, while, do-while,), for terminating the execution of a loop. It is always used inside the loop. The break statement ends the loop immediately when it is encountered.
 
@@ -14,7 +14,7 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
             break;
             end
 
-In the above example, break statement is used inside the loop which terminates the loop when condition is true. In this break is used at index 2 so that the loops stops at index 2 and comes out of the loop.
+In the above example, a break statement is used inside the loop which terminates the loop when condition is true. In this break is used at index 2 so that the loop stops at index 2 and comes out of the loop.
 
 
 
@@ -40,7 +40,7 @@ In the above output, break statement is used inside the loop. The output shows t
 
 # Continue
 
-The continue statement is used to skip the current iteration of a loop. We can use continue statement inside any types of loops such as for, while, and do-while loop. Basically continue statements are used in the situations when we want to continue the loop but do not want the particular iteration in the loop.
+The continue statement is used to skip the current iteration of a loop. We can use the continue statement inside any type of loops such as for, while, and do-while loop. Basically, continue statements are used in situations when we want to continue the loop but do not want the particular iteration in the loop.
 
 Using continue, we can skip the current iteration of a loop and jumps to the next iteration of the loop immediately
 
@@ -56,7 +56,7 @@ Using continue, we can skip the current iteration of a loop and jumps to the nex
             continue;
             end
 
-In the above example, **continue** statement is used inside the loop that skips the current iteration of a loop. In the following loop **continue** is used at index 2 so that the loop skips the particular iteration at index 2 and goes for next iteration .    
+In the above example, **continue** statement is used inside the loop that skips the current iteration of a loop. In the following loop **continue** is used at index 2 so that the loop skips the particular iteration at index 2 and goes for the next iteration.    
 
 
 
@@ -69,7 +69,7 @@ In the above example, **continue** statement is used inside the loop that skips 
 
 ![Untitled Diagram-Page-4 drawio (3)](https://user-images.githubusercontent.com/110447788/188300409-2097d70f-2fc7-4105-9a32-d4fc9c24c9af.png)
 
-In the above output, continue statement is used inside the loop. The output shows the value for iteration 0 & 1 and for iteration 2  continue statement is encountered and displays "Calling continue" and after this jumps to next iteration immediately and prints value for iteration 3 & 4
+In the above output, continue statement is used inside the loop. The output shows the value for iterations 0 & 1 and for iteration 2  continue statement is encountered and displays "Calling continue" and after this jumps to the next iteration immediately and prints the value for iterations 3 & 4
 
 
 **lab link**
@@ -112,7 +112,7 @@ In the above example,  here expression= "x" should match with one of the case it
 
 ![Untitled Diagram-Page-5 drawio (1)](https://user-images.githubusercontent.com/110447788/188300504-805f8740-4cf9-41c7-be1a-6c50a2986b45.png)
 
-In the above output, case statement will execute for all conditions and true for one of them condition. This will print the Value of x = 1 in output
+In the above output, the case statement will execute for all conditions and be true for one of the conditions. This will print the Value of x = 1 in the output
 
 **lab link**
 
@@ -120,8 +120,8 @@ In the above output, case statement will execute for all conditions and true for
 
 ### Using of Case statement without default:   
 In case statement, default statement is used. The default statement is optional, and there can be only one default statement in a case statement.     
-If none of the given case condition is true ,statement within the default statement is executed.    
-Execution will exit the case block without doing anything if none of the items matches with the condition and a default statement is not given.
+If none of the given case conditions is true, the statement within the default statement is executed.    
+Execution will exit the case block without doing anything if none of the items matches the condition and a default statement is not given.
 
 **Syntax:**
 
@@ -143,8 +143,8 @@ Execution will exit the case block without doing anything if none of the items m
               11 : $display("Value of x = %0b" ,x);  
               endcase  
 
-In the above example, a case statement is used without the default statement . Default statement is used when none of the condition is true. In this one of the condition is true and it will print value of x is '1'    
-In this example if none of the case condition is true or no default statement is not given then execution will exit the case block without doing anything 
+In the above example, a case statement is used without the default statement. Default statement is used when none of the conditions is true. In this one of the conditions is true and it will print the value of x is '1'    
+In this example, if none of the case conditions is true or no default statement is not given then execution will exit the case block without doing anything 
 
 **Flowchart:**
 
@@ -152,7 +152,7 @@ In this example if none of the case condition is true or no default statement is
 
 ![Untitled Diagram-Page-2 drawio (8)](https://user-images.githubusercontent.com/110447788/188394434-8c70750b-388b-4537-a9d8-f7c7db2f507d.png)
 
- In the above output, case statement is used without default statement .In this one case condition is true , at the time of execution the output will comes 'Value of x = 1' .If none of the condition is true or default statement is not given then the execution will exit the case block without anything.  
+ In the above output, case statement is used without default statement .In this one case condition is true, at the time of execution the output will come to 'Value of x = 1'.If none of the conditions is true or default statement is not given then the execution will exit the case block without anything.  
 
 
 
@@ -164,7 +164,7 @@ There are three updates for the case statement in the system Verilog and these a
 
 ## 1. unique case
 
-In unique case, if all the case condition is false, it will display a warning (no match is found for the case statement ) with no error.  
+In a unique case, if all the case condition is false, it will display a warning (no match is found for the case statement ) with no error.  
 If all the conditions are true or more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.
 
 **Syntax :**
@@ -184,7 +184,7 @@ If all the conditions are true or more than one condition is true, it will read 
            10 : $display(" Value of x is = %0b", x);
            11 : $display(" Value of x is = %0b", x);
            endcase
-In the above example , the unique case statement is used. Here all the condition are false, this will print the output with a warning and no error.
+In the above example, the unique case statement is used. Here all the conditions are false, this will print the output with a warning and no error.
 
 **Flowchart:**
 
@@ -209,18 +209,18 @@ In the above output, all the condition is false so unique case gives a warning w
              11  :$display("Value of x is =%0b" , x);
              endcase
 
-In the above example, unique case statement is used . In the unique case more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.    
-In this two condition is true, at the time of execution this will take the first matched condition and print the value of x = '0' with a warning(no error)
+In the above example, unique case statement is used. In the unique case, if more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.    
+In these two condition is true, at the time of execution this will take the first matched condition and print the value of x = '0' with a warning(no error)
 
 ![Untitled Diagram-Page-3 drawio (2)](https://user-images.githubusercontent.com/110447788/188424211-6e39fd47-a153-47be-8154-a808116d2dbb.png)
 
  
-In the above output, unique case statement is used. In this more than one condition is true , unique case will read the first matched condition and will give the Value of x = '0' with a wraning (no error) .
+In the above output, unique case statement is used. In this more than one condition is true, unique case will read the first matched condition and will give the Value of x = '0' with a warning (no error).
 
 
 ## 2. unique0 case
 
-In unique0 case, if all the case condition is false, it will not display a warning with no error .   
+In unique0 case, if all the case condition is false, it will not display a warning with no error.   
 If all the conditions are true or more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.
 
 **Syntax :**
@@ -243,13 +243,13 @@ If all the conditions are true or more than one condition is true, it will read 
             01 : $display(" Value of x is = %0b", x);
             endcase
 
-In the above example , unique0 case is used. In this two condition is true and unique0 will read the firs right or matched condition and prints the output Value of x = "1" with the warning.
+In the above example, unique0 case is used. In these two condition is true and unique0 will read the first right or matched condition and prints the output Value of x = "1" with the warning.
 
 **Flowchart:**
 
 ![Untitled Diagram-Page-8 drawio (3)](https://user-images.githubusercontent.com/110447788/188300546-eb50b6e6-a5b8-44a4-94fe-e73f828b8e9a.png)
 
-In the above output, two condition is true at a time this will make case statement is not unique , uniquq0 will read the first right matched condition and display the  Value of x is 1 with the warning 
+In the above output, two conditions is true at a time this will make the case statement is not unique, uniquq0 will read the first right matched condition and display the  Value of x is 1 with the warning 
 
 
 **lab link**
@@ -277,14 +277,14 @@ In this type of case statement, if more than one case condition is true, it will
             7 : $display ("Found to be 7");
             endcase
 
-In the above example, priority case is used. In this two condition is right or matched condition so priority case will read the first right condition and executed is and display the output with no warning and no error.
+In the above example, priority case is used. In these two conditions is the right or matched condition so the priority case will read the first right condition and execute it and display the output with no warning and no error.
 
 **Flowchart:**
 
 
 ![Untitled Diagram-Page-9 drawio (4)](https://user-images.githubusercontent.com/110447788/188300570-d5fc26b9-0fac-4499-9cbf-8785c03171f2.png)
 
-In the above output, more than one condition is true. priority case checks the first right matched condition, executes it and display the output without warning and error.
+In the above output, more than one condition is true. priority case checks the first right matched condition, executes it, and displays the output without warning and error.
 
 **lab link**
 
