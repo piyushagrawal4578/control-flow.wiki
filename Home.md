@@ -198,7 +198,23 @@ In the above output, all the condition is false so unique case gives a warning w
 **lab output link**
 
 
+**Example:**
+           
+             x = 2'b00;
+             unique case(x)
+             00 : $display("Value of x is =%0b" , x);
+             00 : $display("Value of x is =%0b" , x);
+             01 : $display("Value of x is =%0b" , x);
+             10  : $display("Value of x is =%0b" , x);
+             11  :$display("Value of x is =%0b" , x);
+             endcase
 
+In the above example, unique case statement is used . In the unique case more than one condition is true, it will read the first right or matched case condition and will display the output with one warning and no error.    
+In this two condition is true, at the time of execution this will take the first matched condition and print the value of x = '0' with a warning(no error)
+
+![jjj](https://user-images.githubusercontent.com/110447788/188420307-23c75d65-c1ec-4c88-866f-9858f469844b.png)
+ 
+In the above output, unique case statement is used. In this more than one condition is true , unique case will read the first matched condition and will give the Value of x = '0' with a wraning (no error) .
 
 
 ## 2. unique0 case
