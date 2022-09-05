@@ -72,9 +72,9 @@ In the above example, **continue** statement is used inside the loop that skips 
 In the above output, continue statement is used inside the loop. The output shows the value for iterations 0 & 1 and for iteration 2  continue statement is encountered and displays "Calling continue" and after this jumps to the next iteration immediately and prints the value for iterations 3 & 4
 
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/continue/continue.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/continue/continue_sv_op.log
 
 # case 
 
