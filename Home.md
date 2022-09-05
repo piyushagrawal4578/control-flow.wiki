@@ -308,9 +308,9 @@ In the above example, unique0 case is used. In these two condition is true and u
 In the above output, two conditions is true at a time this will make the case statement is not unique, uniquq0 will read the first right matched condition and display the  Value of x is 1 with the warning 
 
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique0_case/unique0_case.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique0_case/unique0_case_op.log
 
 ## 3. priority case  
 
@@ -342,6 +342,6 @@ In the above example, priority case is used. In these two conditions is the righ
 
 In the above output, more than one condition is true. priority case checks the first right matched condition, executes it, and displays the output without warning and error.
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/priority_case/priority_case.sv
 
-**lab output link**           
+**lab output link**  https://github.com/piyushagrawal4578/control-flow/blob/main/priority_case/priority_case_op.log          
