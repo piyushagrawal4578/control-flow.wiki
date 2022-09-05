@@ -200,7 +200,7 @@ In the above example, the unique case statement is used. Here all the conditions
 
 ![Untitled Diagram-Page-6 drawio (3)](https://user-images.githubusercontent.com/110447788/188300519-a4af7834-91ea-44c9-9f11-c61f7497efbb.png)
 
-In the above output, all the condition is false so unique case gives a warning with no error.
+In the above output, all the condition is false so the unique case gives a warning with no error.
 
 
 **lab link**
@@ -247,16 +247,19 @@ If none of the conditions is true inside the unique case statement then default 
             x = 2'b01;
             unique case(x)
             00 : $display("Value of x is =%0b" , x);
-            01 : $display("Value of x is =%0b" , x);
+           // 01 : $display("Value of x is =%0b" , x);
             10 : $display("Value of x is =%0b" , x);
             11 : $display("Value of x is =%0b" , x);
             default  :$display("Value of x is =%0b" , x);
             endcase
 
-In the above example, the default statement is used inside the unique case statement .  
-In this
+In the above example, the default statement is used inside the unique case statement.  
+In this, if no conditions of the case statement are true then the default statement will get executed.
 
+![Untitled Diagram-Page-5 drawio (2)](https://user-images.githubusercontent.com/110447788/188492977-950cee1a-5762-440c-ba60-fcb911e155ec.png)
 
+In the above output, there is no condition is true inside the case statement, then default statement is get executed and prints the 'Value of x = 1'
+in the output.
 ## 2. unique0 case
 
 In unique0 case, if all the case condition is false, it will not display a warning with no error.   
