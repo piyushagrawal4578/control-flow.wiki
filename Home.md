@@ -235,9 +235,10 @@ In these two condition is true, at the time of execution this will take the firs
  
 In the above output, a unique case statement is used. In this more than one condition is true, unique case will read the first matched condition and will give the Value of x = '0' with a warning (no error).
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique2_case/unique_case2.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique2_case/unique2_case_op.log
+
 
 ### unique case with default statement
 
@@ -273,10 +274,9 @@ In this, if no conditions of the case statement are true then the default statem
 In the above output, there is no condition is true inside the case statement, then default statement is get executed and prints the 'Value of x = 1'
 in the output.
 
-**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique2_case/unique_case2.sv
+**lab link**  https://github.com/piyushagrawal4578/control-flow/blob/main/unique_case_default/unique_case_default.sv
 
-**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique2_case/unique2_case_op.log
-
+**lab output link**  https://github.com/piyushagrawal4578/control-flow/blob/main/unique_case_default/unique_case_default_op.log
 
 ## 2. unique0 case
 
