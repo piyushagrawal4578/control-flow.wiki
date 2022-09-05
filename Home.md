@@ -225,7 +225,36 @@ In these two condition is true, at the time of execution this will take the firs
 ![Untitled Diagram-Page-3 drawio (2)](https://user-images.githubusercontent.com/110447788/188424211-6e39fd47-a153-47be-8154-a808116d2dbb.png)
 
  
-In the above output, unique case statement is used. In this more than one condition is true, unique case will read the first matched condition and will give the Value of x = '0' with a warning (no error).
+In the above output, a unique case statement is used. In this more than one condition is true, unique case will read the first matched condition and will give the Value of x = '0' with a warning (no error).
+
+### unique case with default statement
+
+In this, we will use the default statement inside the unique case statement.    
+If none of the conditions is true inside the unique case statement then default statement will get executed.
+
+**Syntax:**
+
+           unique case(condition)
+           condition_1: Statements ;
+           condition_2: Statements ;
+           ............
+           conditon_N: Statements;
+           default :   Statements;
+           endcase 
+
+**Example:**
+
+            x = 2'b01;
+            unique case(x)
+            00 : $display("Value of x is =%0b" , x);
+            01 : $display("Value of x is =%0b" , x);
+            10 : $display("Value of x is =%0b" , x);
+            11 : $display("Value of x is =%0b" , x);
+            default  :$display("Value of x is =%0b" , x);
+            endcase
+
+In the above example, the default statement is used inside the unique case statement .  
+In this
 
 
 ## 2. unique0 case
