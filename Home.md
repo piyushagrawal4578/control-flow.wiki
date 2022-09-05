@@ -117,9 +117,9 @@ In the above example,  here expression= "x" should match with one of the case it
 
 In the above output, the case statement will execute for all conditions and be true for one of the conditions. This will print the Value of x = 1 in the output
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/case/case.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/case/case_op.log
 
 ### Using of Case statement without default:   
 In case statement, default statement is used. The default statement is optional, and there can be only one default statement in a case statement.     
