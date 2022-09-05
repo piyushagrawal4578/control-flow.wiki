@@ -207,9 +207,9 @@ In the above example, the unique case statement is used. Here all the conditions
 In the above output, all the condition is false so the unique case gives a warning with no error.
 
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique_case/unique_case.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique_case/unique_case_op.log
 
 
 **Example:**
@@ -230,6 +230,10 @@ In these two condition is true, at the time of execution this will take the firs
 
  
 In the above output, a unique case statement is used. In this more than one condition is true, unique case will read the first matched condition and will give the Value of x = '0' with a warning (no error).
+
+**lab link**
+
+**lab output link**
 
 ### unique case with default statement
 
@@ -264,6 +268,12 @@ In this, if no conditions of the case statement are true then the default statem
 
 In the above output, there is no condition is true inside the case statement, then default statement is get executed and prints the 'Value of x = 1'
 in the output.
+
+**lab link**
+
+**lab output link**
+
+
 ## 2. unique0 case
 
 In unique0 case, if all the case condition is false, it will not display a warning with no error.   
