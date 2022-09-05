@@ -269,9 +269,9 @@ In this, if no conditions of the case statement are true then the default statem
 In the above output, there is no condition is true inside the case statement, then default statement is get executed and prints the 'Value of x = 1'
 in the output.
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique2_case/unique_case2.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/unique2_case/unique2_case_op.log
 
 
 ## 2. unique0 case
