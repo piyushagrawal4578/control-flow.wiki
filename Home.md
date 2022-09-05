@@ -157,6 +157,10 @@ In this example, if none of the case conditions is true or no default statement 
 
  In the above output, case statement is used without default statement .In this one case condition is true, at the time of execution the output will come to 'Value of x = 1'.If none of the conditions is true or the default statement is not given then the execution will exit the case block without anything.  
 
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/case_default/case_without_default.sv
+
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/case_default/case_without_default_op.log
+
 ### Use of Break statement inside the case statement:
 
 the break statement is not allowed to use within the loops. while using a break inside the case statement, an error has occurred.
