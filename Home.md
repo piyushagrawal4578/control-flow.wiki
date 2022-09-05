@@ -79,7 +79,8 @@ In the above output, continue statement is used inside the loop. The output show
 # case 
 
 The case statement allows us to execute the code for the particular case expression. This will give the proper structure for a long code and decrease the complexity of the code also.   
- Case statement evaluates a given expression and based on the evaluated value(matching a certain condition), it executes the statements associated with it. Basically, it is used to perform different actions based on different conditions.
+ Case statement evaluates a given expression and based on the evaluated value(matching a certain condition), it executes the statements associated with it. Basically, it is used to perform different actions based on different conditions.      
+A system verilog case statement starts with the case keyword and ends with the endcase keyword. A block of multiple statement must be grouped and be within the begin and end statement.
 
 **Syntax:**
 
@@ -152,9 +153,16 @@ In this example, if none of the case conditions is true or no default statement 
 
 ![Untitled Diagram-Page-2 drawio (8)](https://user-images.githubusercontent.com/110447788/188394434-8c70750b-388b-4537-a9d8-f7c7db2f507d.png)
 
- In the above output, case statement is used without default statement .In this one case condition is true, at the time of execution the output will come to 'Value of x = 1'.If none of the conditions is true or default statement is not given then the execution will exit the case block without anything.  
+ In the above output, case statement is used without default statement .In this one case condition is true, at the time of execution the output will come to 'Value of x = 1'.If none of the conditions is true or the default statement is not given then the execution will exit the case block without anything.  
 
+### Use of Break statement inside the case statement.
 
+the break statement is not allowed to use within the loops. while using a break inside the case statement, an error has occurred.
+
+![Untitled Diagram-Page-4 drawio (4)](https://user-images.githubusercontent.com/110447788/188432824-01ddb873-d877-44d1-b65d-78116d2b6020.png)
+ 
+In the above output, a break statement is used inside the case statement. System Verilog does not allow the use of a break statement inside the case statement.  
+In this, an error will occurs.
 
 There are three updates for the case statement in the system Verilog and these are -
 
