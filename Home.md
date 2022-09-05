@@ -88,6 +88,7 @@ The case statement allows us to execute the code for the particular case express
         condition_2: Statements ;
         ...........
         conditon_N: Statements;
+        default   : Statements;
         endcase
 
 ### Example:         
@@ -116,6 +117,43 @@ In the above output, case statement will execute for all conditions and true for
 **lab link**
 
 **lab output link**
+
+### Using of Case statement without default:   
+In case statement, default statement is used. The default statement is optional, and there can be only one default statement in a case statement.     
+If none of the given case condition is true ,statement within the default statement is executed.    
+Execution will exit the case block without doing anything if none of the items matches with the condition and a default statement is not given.
+
+**Syntax:**
+
+            case(condition)  
+            condition_1: Statements ;   
+            condition_2: Statements ;  
+            ...........  
+            conditon_N: Statements;  
+            endcase  
+
+
+**Example:**
+ 
+              x = 2'b01;  
+              case(x)  
+              00 : $display("Value of x = %0b", x);  
+              01 : $display("Value of x = %0b",x);  
+              10 : $display("Value of x = %0b",x);  
+              11 : $display("Value of x = %0b" ,x);  
+              endcase  
+
+In the above example, a case statement is used without the default statement . Default statement is used when none of the condition is true. In this one of the condition is true and it will print value of x is '1'    
+In this example if none of the case condition is true or no default statement is not given then execution will exit the case block without doing anything 
+
+**Flowchart:**
+
+![Untitled Diagram drawio (24)](https://user-images.githubusercontent.com/110447788/188387249-68cd086b-7cd0-4ec8-97cc-5d96d511eeb8.png)
+
+![Screenshot (18) default](https://user-images.githubusercontent.com/110447788/188392891-fbf7d5eb-61a1-4eb6-af12-c2505e2df16b.png)
+ In the above output, case statement is used without default statement .In this one case condition is true , at the time of execution the output will comes 'Value of x = 1' .If none of the condition is true or default statement is not given then the execution will exit the case block without anything.  
+
+
 
 There are three updates for the case statement in the system Verilog and these are -
 
