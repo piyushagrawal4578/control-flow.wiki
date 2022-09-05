@@ -150,7 +150,8 @@ In this example if none of the case condition is true or no default statement is
 
 ![Untitled Diagram drawio (24)](https://user-images.githubusercontent.com/110447788/188387249-68cd086b-7cd0-4ec8-97cc-5d96d511eeb8.png)
 
-![Screenshot (18) default](https://user-images.githubusercontent.com/110447788/188392891-fbf7d5eb-61a1-4eb6-af12-c2505e2df16b.png)
+![Untitled Diagram-Page-2 drawio (8)](https://user-images.githubusercontent.com/110447788/188394434-8c70750b-388b-4537-a9d8-f7c7db2f507d.png)
+
  In the above output, case statement is used without default statement .In this one case condition is true , at the time of execution the output will comes 'Value of x = 1' .If none of the condition is true or default statement is not given then the execution will exit the case block without anything.  
 
 
