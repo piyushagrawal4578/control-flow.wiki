@@ -32,9 +32,9 @@ In the above output, break statement is used inside the loop. The output shows t
 
 
 
-**lab link**
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/break/break.sv
 
-**lab output link**
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/break/break_op.log
 
 
 
