@@ -197,6 +197,10 @@ In the above output, all the condition is false so unique case gives a warning w
 
 **lab output link**
 
+
+
+
+
 ## 2. unique0 case
 
 In unique0 case, if all the case condition is false, it will not display a warning with no error .   
