@@ -170,6 +170,10 @@ the break statement is not allowed to use within the loops. while using a break 
 In the above output, a break statement is used inside the case statement. System Verilog does not allow the use of a break statement inside the case statement.  
 In this, an error will occur.
 
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/break_case/break_case.sv
+
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/break_case/break_case_op.log
+
 There are three updates for the case statement in the system Verilog and these are -
 
 1. unique case  
