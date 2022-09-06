@@ -200,6 +200,11 @@ In the above example, we are declaring a range in a case statement with the use 
 
 In the above output, the case statement will get executed with the use of inside statement.The case statement will get executed and displays the output 'Value of x = 6'  
 
+**lab link** https://github.com/piyushagrawal4578/control-flow/blob/main/case_range/case_range.sv
+
+**lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/case_range/case_range_op.log
+
+
 ### Use of Break statement inside the case statement:
 
 the break statement is not allowed to use within the loops. while using a break inside the case statement, an error has occurred.
