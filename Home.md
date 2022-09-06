@@ -13,6 +13,7 @@ We can use break statements in any loop(for, foreach, forever, do-while, while, 
             $display("----Calling break----");
             break;
             end
+![Untitled Diagram-Page-2 drawio (10)](https://user-images.githubusercontent.com/110447788/188624915-9e0e18c4-9d1b-43a8-8873-95e4f03276e9.png)
 
 In the above example, a break statement is used inside the loop which terminates the loop when condition is true. In this break is used at index 2 so that the loop stops at index 2 and comes out of the loop.
 
