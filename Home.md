@@ -169,10 +169,10 @@ In this example, if none of the case conditions is true or no default statement 
 
 **lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/case_default/case_without_default_op.log
 
-### Using of range in case statement with the use of inside statement:
+### Using of range in case statement with the use of inside statement:    
 
-
-
+In this, the range is declared in the case statement with the use of an inside statement.    
+If we want to give a range value in a case statement, this will be done with help of an inside statement.
 
 **Syntax:**
          
