@@ -225,7 +225,7 @@ In this, an error will occur.
 
 **lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/break_case/break_case_op.log
 
-**Using of disable keyword to disable the Task**
+**Using of disable keyword to disable the nested loop inside the task**
 
 Using the disable keyword followed by a task will only disable tasks and named blocks.
 The disable statement discontinues the execution of a named group of statements. 
@@ -258,6 +258,10 @@ The below figure shows the output in which disable keyword is used to disables t
 ![Screenshot (24)](https://user-images.githubusercontent.com/110447788/188873987-430a7984-a3df-4d51-bfa1-2e562f509844.png)
 
                           Fig - : Output: Using of disable keyword inside task
+
+**GitHub Lab Code link:** https://github.com/piyushagrawal4578/control-flow/blob/main/nested_loop/nested_loop.sv
+
+**GitHub Lab Output Code:** https://github.com/piyushagrawal4578/control-flow/blob/main/nested_loop/nested_loop_op.log
 
 There are three updates for the case statement in the system Verilog and these are -
 
