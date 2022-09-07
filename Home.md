@@ -3,6 +3,10 @@ A break statement is used to terminate the loop immediately. When a break statem
 
 We can use break statements in any loop(for, foreach, forever, do-while, while, do-while,), for terminating the execution of a loop. It is always used inside the loop. The break statement ends the loop immediately when it is encountered.
 
+![opppp](https://user-images.githubusercontent.com/110447788/188843715-e92aa11f-f94c-49f8-a001-b9037992d190.png)
+
+
+
 **Syntax**:
 
 `break;`
