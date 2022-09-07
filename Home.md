@@ -225,6 +225,29 @@ In this, an error will occur.
 
 **lab output link** https://github.com/piyushagrawal4578/control-flow/blob/main/break_case/break_case_op.log
 
+**Use of disable keyword to disable the task**
+Using the disable keyword followed by a task will only disable tasks and named blocks.
+The disable statement discontinues execution of a named group of statements. 
+
+**Example:**
+            task nes();
+            for (int i=1;i<=3;i++)
+            begin
+            for(int j=1;j<=3;j++)
+            begin
+            if(i==2)
+            begin
+            disable nes;
+            end
+            $display("\t i= %0d , j= %0d ",i,j);
+            end
+            end
+          endtask
+         endmodule:nested_loop
+
+
+
+
 There are three updates for the case statement in the system Verilog and these are -
 
 1. unique case  
